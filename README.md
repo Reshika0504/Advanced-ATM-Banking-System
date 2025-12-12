@@ -351,7 +351,7 @@ class DateTimeHelper {
 
 ---
 
-## 🏆 Resume Highlights
+## 🏆Highlights
 
 ### Technical Skills Demonstrated
 ✅ Advanced C++ Programming (C++11 standards)  
@@ -372,71 +372,7 @@ class DateTimeHelper {
 
 ---
 
-## 🚀 Future Enhancements
 
-- [ ] **GUI Implementation**: Qt or wxWidgets interface
-- [ ] **Database Integration**: SQLite or MySQL backend
-- [ ] **Network Support**: Client-server architecture
-- [ ] **Multi-currency**: Support for multiple currencies
-- [ ] **Loan System**: Personal and business loans
-- [ ] **Credit/Debit Cards**: Card management system
-- [ ] **Mobile App**: Cross-platform mobile application
-- [ ] **Encryption**: AES encryption for sensitive data
-- [ ] **2FA**: Two-factor authentication
-- [ ] **API**: RESTful API for integrations
-
----
-
-## 📝 Interview Talking Points
-
-### 1. **Architecture**
-> "I designed a modular architecture with separate Account and ATM classes, plus utility classes for cross-cutting concerns like logging and validation."
-
-### 2. **Data Structures**
-> "I used std::map for O(log n) account lookups and std::vector for dynamic transaction history. This provides optimal performance for the expected use cases."
-
-### 3. **Security**
-> "Implemented multiple security layers: PIN validation, login attempt limits, daily withdrawal limits, input sanitization, and transaction logging."
-
-### 4. **Validation**
-> "Created a comprehensive Validator class using regex patterns for email, phone, and other inputs. This ensures data integrity at the entry point."
-
-### 5. **Scalability**
-> "The design is easily extensible - adding new account types or transaction types only requires minimal changes due to the use of enums and polymorphic design."
-
----
-
-## 🤝 Contributing
-
-This is a portfolio project. Feedback and suggestions are welcome!
-
----
-
-## 📄 License
-
-Free to use for educational and portfolio purposes.
-
----
-
-## 👨‍💻 Author
-
-**Your Name**  
-Created as a professional C++ portfolio project  
-Demonstrating advanced programming skills for job applications
-
----
-
-## 📞 Contact
-
-- **Email**: your.email@example.com
-- **LinkedIn**: linkedin.com/in/yourprofile
-- **GitHub**: github.com/yourusername
-
----
-
-<div align="center">
-
-### ⭐ Star this project if you found it helpful!
 
 **Built with 💻 and ☕ using C++11**
 
