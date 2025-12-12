@@ -1,0 +1,18 @@
+# Executables
+*.exe
+
+# Data files (generated at runtime)
+*.dat
+atm_log.txt
+
+# IDE files
+.vscode/
+.vs/
+
+# Compiled Object files
+*.o
+*.obj
+
+# System files
+Thumbs.db
+.DS_Store

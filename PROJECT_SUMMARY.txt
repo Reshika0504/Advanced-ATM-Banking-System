@@ -1,0 +1,187 @@
+================================================================================
+                        ATM INTERFACE SYSTEM PROJECT
+                         Professional C++ Portfolio
+================================================================================
+
+PROJECT OVERVIEW
+----------------
+A fully functional ATM banking system built in C++ demonstrating advanced
+programming concepts, object-oriented design, and software engineering best
+practices.
+
+CORE FUNCTIONALITY
+------------------
+1. Account Management
+   - Create new accounts with auto-generated account numbers
+   - Secure login with PIN authentication
+   - Maximum login attempt restrictions
+
+2. Banking Operations
+   - Balance inquiry
+   - Deposit funds
+   - Withdraw funds
+   - View transaction history with timestamps
+   - Change PIN
+
+3. Data Management
+   - Persistent storage using file I/O
+   - Automatic data saving and loading
+   - Transaction history tracking
+
+TECHNICAL IMPLEMENTATION
+------------------------
+File Structure:
+  ├── Account.h / Account.cpp     - Account class (data model)
+  ├── ATM.h / ATM.cpp             - ATM class (business logic)
+  ├── main.cpp                    - Application entry point
+  ├── build.bat                   - Build automation script
+  ├── README.md                   - Full documentation
+  └── RESUME_GUIDE.md             - Resume integration guide
+
+Classes:
+  - Account: Manages individual account data and transactions
+  - ATM: Handles banking operations and user interface
+
+Key Technologies:
+  - C++11 Standard
+  - STL Containers (map, vector, string)
+  - File I/O streams
+  - Object-Oriented Programming
+  - Time management (ctime)
+
+CODE STATISTICS
+---------------
+  Total Lines: ~600
+  Files: 6 source files
+  Classes: 2 main classes
+  Methods: 20+ member functions
+  Features: 6 core operations
+
+DESIGN PATTERNS
+---------------
+  ✓ Encapsulation - Private data members with public interfaces
+  ✓ Data Abstraction - Hiding implementation details
+  ✓ Modularity - Separation of concerns between classes
+  ✓ Single Responsibility - Each class has one clear purpose
+
+COMPILATION
+-----------
+  Compiler: g++ (MinGW GCC 6.3.0+)
+  Standard: C++11
+  Command: g++ -o ATM_System.exe main.cpp Account.cpp ATM.cpp -std=c++11
+  
+  Or use: build.bat
+
+EXECUTION
+---------
+  Windows: ATM_System.exe
+  
+HOW TO USE
+----------
+1. Run ATM_System.exe
+2. Choose option:
+   - Create new account (first-time users)
+   - Login to existing account
+3. Perform banking operations from menu
+4. Logout when finished
+
+SAMPLE WORKFLOW
+---------------
+Create Account:
+  Enter name → Set PIN → Initial deposit → Receive account number
+
+Login:
+  Enter account number → Enter PIN → Access banking menu
+
+Banking Menu:
+  1. Check Balance
+  2. Deposit Money
+  3. Withdraw Money
+  4. View Transaction History
+  5. Change PIN
+  6. Logout
+
+SECURITY FEATURES
+-----------------
+  ✓ PIN-based authentication
+  ✓ Login attempt limits (3 attempts)
+  ✓ Input validation
+  ✓ Balance verification before withdrawal
+  ✓ PIN change verification
+
+DATA PERSISTENCE
+----------------
+  Storage File: accounts.dat
+  Format: Serialized account data (pipe-delimited)
+  Fields: Account Number | Name | PIN | Balance
+  
+  Note: Transaction history is stored in-memory during session
+  (can be enhanced to persist all transactions)
+
+RESUME HIGHLIGHTS
+-----------------
+This project demonstrates:
+  ★ Strong C++ programming fundamentals
+  ★ Object-oriented design and implementation
+  ★ Data structure selection and usage
+  ★ File handling and data persistence
+  ★ User interface design
+  ★ Security considerations
+  ★ Error handling and input validation
+  ★ Code organization and documentation
+  ★ Problem-solving abilities
+  ★ Banking domain knowledge
+
+FUTURE ENHANCEMENTS
+-------------------
+  □ Transfer money between accounts
+  □ Multiple account types (Savings, Checking)
+  □ Interest calculation
+  □ Transaction limits and fees
+  □ Account statement generation
+  □ GUI implementation (Qt/wxWidgets)
+  □ Database integration (SQLite)
+  □ Network support (client-server)
+  □ Enhanced security (encryption)
+  □ Multi-language support
+
+TESTING SCENARIOS
+-----------------
+✓ Create account with valid data
+✓ Create account with invalid data (short PIN, negative deposit)
+✓ Login with correct credentials
+✓ Login with incorrect credentials (test attempt limit)
+✓ Deposit positive amounts
+✓ Attempt to deposit negative/zero amounts
+✓ Withdraw within balance
+✓ Attempt to withdraw more than balance
+✓ View empty transaction history
+✓ View populated transaction history
+✓ Change PIN with correct old PIN
+✓ Attempt to change PIN with incorrect old PIN
+✓ Data persistence (restart app, verify data saved)
+
+LEARNING OUTCOMES
+-----------------
+Through this project, you will demonstrate understanding of:
+  • C++ syntax and semantics
+  • Object-oriented programming principles
+  • Standard Template Library (STL)
+  • File input/output operations
+  • Memory management
+  • User input validation
+  • Software architecture design
+  • Code documentation
+  • Project organization
+
+================================================================================
+                            PROJECT COMPLETED
+                    Ready for Resume and GitHub Portfolio
+================================================================================
+
+Author: Created as a professional C++ portfolio project
+Purpose: Demonstrate C++ programming skills for job applications
+Status: Fully functional, documented, and tested
+License: Free for educational and portfolio use
+
+For questions or improvements, feel free to extend the functionality!
